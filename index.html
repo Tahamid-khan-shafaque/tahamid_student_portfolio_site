@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Your Name — PHP & Laravel Developer. Computer Science graduate based in Italy, applying for a Master's degree." />
+  <title>Tahamid Khan | CS Graduate</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">
+        <span class="logo-mark">TK</span>
+        <span class="logo-text">Tahamid<span> Khan</span></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#faq" style="color: white;" class="btn btn-primary nav-cta">Read the FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="dot"></span> Currently in Bangladesh · Open to Master's opportunities
+          </span>
+          <h1 class="hero-title">
+         Hi, I’m Tahamid Khan, an aspiring Master’s student in Italy.
+          </h1>
+          <p class="hero-lead">
+            Computer Science graduate and Software Engineer with 2.5+ years of industry experience in Laravel & PHP
+            based
+            application development. Intending to pursue a Master’s in Italy as a step toward a research-oriented career
+            in Software Engineering.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my projects</a>
+            <a href="#faq" class="btn btn-ghost">Read the FAQ →</a>
+          </div>
+
+          <ul class="hero-stats" role="list">
+            <li>
+              <strong>2.5+</strong>
+              <span>Years of experience</span>
+            </li>
+            <li>
+              <strong>15+</strong>
+              <span>Projects delivered</span>
+            </li>
+            <li>
+              <strong>BSc</strong>
+              <span>Computer Science</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar-card">
+            <div class="avatar-photo">
+              <img src="/tahamid.JPG" alt="Tahamid Khan" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="avatar-meta">
+              <span class="status"><span class="status-dot"></span> Experienced</span>
+              <span class="role">PHP &amp; Laravel Developer</span>
+
+            </div>
+          </div>
+          <div class="floating floating-1">
+            <span class="f-label">Laravel</span>
+          </div>
+          <div class="floating floating-2">
+            <span class="f-label">PHP · MySQL</span>
+          </div>
+          <div class="floating floating-3">
+            <span class="f-label">REST APIs</span>
+          </div>
+
+        </div>
+    </section>
+
+    <!-- Marquee / Tools -->
+    <section class="brands">
+      <div class="container">
+        <p class="brands-title">Daily tools &amp; technologies</p>
+        <div class="brands-grid">
+          <span>PHP</span>
+          <span>Laravel</span>
+          <span>MySQL</span>
+          <span>JavaScript</span>
+          <span>Git</span>
+          <span>Linux</span>
+          <span>Postman</span>
+          <span>RESTful API</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="section-head">
+          <span class="kicker">About me</span>
+          <h2>Dedicated learner, Growing professional.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I'm a Computer Science graduate with hands-on experience building
+            real-world web applications, primarily using PHP and Laravel. My work has spanned
+            everything from REST APIs and admin dashboards to e-commerce flows and database
+            design also some other stacks like wordpress.
+          </p>
+          <p>
+            I am currently applying to Master’s programs in Computer Science / Software Engineering. I am particularly
+            interested in research areas such as scalable distributed systems, software architecture, artificial
+            intelligence integration, and data-driven system design.
+          </p>
+          <ul class="about-list">
+            <li><span>01</span> Bachelor's degree in Computer Science</li>
+            <li><span>02</span> 2.5+ years of professional PHP &amp; Laravel development</li>
+            <li><span>03</span> Strong foundation in databases, OOP &amp; clean code</li>
+            <li><span>04</span> Currently applying for Master's programs in Italy</li>
+          </ul>
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills / Tech Stack -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head center">
+          <span class="kicker">Tech stack</span>
+          <h2>Skills &amp; technologies</h2>
+          <p class="lead">A practical toolkit refined through hands-on experience building and maintaining
+            production-grade software applications.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Backend Development</h3>
+            <p>Building robust server-side applications, REST APIs, and authentication systems with clean, maintainable
+              code.</p>
+            <ul class="tags">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>OOP</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+              </svg>
+            </div>
+            <h3>Databases</h3>
+            <p>Designing relational schemas, writing optimized queries, and managing migrations in production
+              environments.</p>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>Eloquent ORM</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3>Frontend</h3>
+            <p>Comfortable building responsive interfaces with Reactjs, VeuJs and templating in Blade.</p>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Blade</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+              </svg>
+            </div>
+            <h3>Version Control</h3>
+            <p>Daily Git workflow with branching, code reviews, pull requests, and team collaboration on GitHub/GitLab.
+            </p>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>GitLab</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3>Tools &amp; Workflow</h3>
+            <p>Comfortable with Linux environments, deployments, and the everyday tooling of a backend developer.</p>
+            <ul class="tags">
+              <li>Linux</li>
+              <li>Composer</li>
+              <li>Postman</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+            </div>
+            <h3>Soft Skills</h3>
+            <p>Clear written communication, collaborative mindset, and a strong sense of ownership over the work I
+              deliver.</p>
+            <ul class="tags">
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Problem-solving</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+
+        <!-- Section header -->
+        <div class="pg-section-head">
+          <div class="pg-head-left">
+            <span class="kicker">Selected work</span>
+            <h2> Projects &amp; Modules I've Built</h2>
+          </div>
+          <div class="pg-head-right">
+            <span class="pg-count-badge">projects</span>
+            <p style="text-align: justify;">Delivering high-impact, real-world applications—including Reed Graduation Services (RGS) for top-tier
+              universities, robust CRM platforms, and bespoke WordPress interior design sites and many more.
+              Specializing in the end-to-end development of full-scale admin systems built with
+              Laravel,CakePHP,WordPress and powered by secure REST APIs. &amp;
+              PHP.</p>
+          </div>
+        </div>
+
+        <!-- Gallery grid -->
+        <div class="pg-grid">
+
+          <!-- Featured tile: col span 2, row span 2 -->
+          <article class="pg-tile pg-featured" id="proj-1">
+            <img src="/image1.png" alt="Inventory &amp; Sales Management" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">CakePHP · MySQL</span>
+                  <h3>Student Data Management & Tracking Feature</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This module ensures that on the day of the ceremony, the event organizers know exactly
+                who is coming, what they should be wearing, and where they need to be.</p>
+            </div>
+            <span class="pg-idx">01</span>
+          </article>
+
+          <!-- Tile 2 -->
+          <article class="pg-tile" id="proj-2">
+            <img src="/image2.png" alt="E-commerce REST API" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">REACT INERTIA · PHP</span>
+                  <h3>CRM Lead Feature</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">The module is designed to classify and organize prospective business leads.</p>
+            </div>
+            <span class="pg-idx">02</span>
+          </article>
+
+          <!-- Tile 3 -->
+          <article class="pg-tile" id="proj-3">
+            <img src="/image3.png" alt="School Management Portal" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">Laravel · MySQL</span>
+                  <h3>Role Management & Access Control</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This module provides a robust RBAC (Role-Based Access Control) system designed to
+                secure the platform.</p>
+            </div>
+            <span class="pg-idx">03</span>
+          </article>
+
+          <!-- Tile 4 -->
+          <article class="pg-tile" id="proj-4">
+            <img src="/image4.png" alt="Booking &amp; Appointment System" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">WordPress Elementor</span>
+                  <h3>Interior Design & Architectural Visualization</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is a premium, service-oriented landing page designed for an Interior Design
+                Agency.</p>
+            </div>
+            <span class="pg-idx">04</span>
+          </article>
+
+          <!-- Tile 5 -->
+          <article class="pg-tile" id="proj-5">
+            <img src="/image5.png" alt="Final Year Project" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">CakePHP . MySQL</span>
+                  <h3>Event Presentation & Ceremony Orchestration</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is the Presentations module within the Reed Events (RGS) platform, specifically
+                the List View interface.
+              </p>
+            </div>
+            <span class="pg-idx">05</span>
+          </article>
+
+          <!-- Tile 6 -->
+          <article class="pg-tile" id="proj-6">
+            <img src="/image6.png" alt="Personal Portfolio" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">CakePHP</span>
+                  <h3>Promotional Campaign & Coupon Management</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is the Coupons sub-module within the Orders main module of the Reed Events (RGS)
+                platform.</p>
+            </div>
+            <span class="pg-idx">06</span>
+          </article>
+
+          <!-- Tile 7: wide -->
+          <article class="pg-tile pg-wide" id="proj-7">
+            <img src="/image7.png" alt="Project 7" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">CakePHP</span>
+                  <h3>Dynamic Coupon Configuration & Rule Engine</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is the Add/Edit Coupon interface within the RGS platform, designed to provide
+                granular control over promotional logic and financial incentives.</p>
+            </div>
+            <span class="pg-idx">07</span>
+          </article>
+
+          <!-- Tile 8 -->
+          <article class="pg-tile" id="proj-8">
+            <img src="/image8.png" alt="Project 8" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">CakePHP</span>
+                  <h3>University Ceremony Configuration & Logistics</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is the Add University Ceremony interface, a core administrative module within the
+                RGS platform.</p>
+            </div>
+            <span class="pg-idx">08</span>
+          </article>
+
+          <!-- Tile 9 -->
+          <article class="pg-tile" id="proj-9">
+            <img src="/image9.png" alt="Project 9" loading="lazy" />
+            <div class="pg-bar">
+              <div class="pg-bar-inner">
+                <div>
+                  <span class="pg-label">Laravel</span>
+                  <h3>Centralized Customer Relationship Management (CRM) Hub</h3>
+                </div>
+                <span class="pg-arrow">↗</span>
+              </div>
+              <p class="pg-desc">This is the Customer Management module, acting as the primary database for corporate
+                client relations.</p>
+            </div>
+            <span class="pg-idx">09</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="section experience" id="education">
+      <div class="container experience-grid">
+        <div class="section-head">
+          <span class="kicker">Education &amp; Experience</span>
+          <h2>My academic and professional journey</h2>
+          <p class="lead">From my Bachelor's in Computer Science to professional development experience —
+            and now, the next step.</p>
+        </div>
+
+        <ol class="timeline">
+          <li>
+            <div class="t-when">2026 — Present</div>
+            <div class="t-what">
+              <h3>Master's Degree Applicant</h3>
+              <span class="t-where">Italy · Open to Master's opportunities</span>
+              <p>Actively applying to Master's programs in Computer Science, Software
+                Engineering, and related fields.</p>
+            </div>
+          </li>
+
+          <li>
+            <div class="t-when">2025 — 2026</div>
+            <div class="t-what">
+              <h3>PHP & Laravel Developer</h3>
+              <span class="t-where">Project 2morrow Software Limited</span>
+              <p>Developed end-to-end web applications and internal management tools using the Laravel framework.
+                Synchronized with a specialized team to implement complex features through Git-managed repositories and
+                Agile best practices.</p>
+            </div>
+          </li>
+
+
+          <li>
+            <div class="t-when">2023 — 2025</div>
+            <div class="t-what">
+              <h3>PHP Developer</h3>
+              <span class="t-where">Bit Mascot</span>
+              <p>Built and maintained CakePHP based web applications, REST APIs, and admin dashboards. Collaborated with
+                a small team using Git and Agile workflows.</p>
+            </div>
+          </li>
+
+          <li>
+            <div class="t-when">2023(July) — 2023(Oct)</div>
+            <div class="t-what">
+              <h3>Internship at Bit Mascot</h3>
+              <span class="t-where">Intern PHP Developer</span>
+              <p>Started my professional career via internship by writing PHP, designing MySQL schemas, and shipping
+                features.</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-when">2019 — 2023</div>
+            <div class="t-what">
+              <h3>BSc in Computer Science</h3>
+              <span class="t-where">University Of Asia Pacific</span>
+              <p>Completed a four-year degree covering data structures, algorithms, databases, software engineering,
+                networks, and operating systems.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Gallery / On the job -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <span class="kicker">On the job</span>
+            <h2>Glimpses from the work</h2>
+          </div>
+          <p class="section-sub">
+            A visual representation of my journey from academic learning to practical experience, highlighting my
+            curiosity and desire to keep learning.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+
+          <!-- Card 1: Home Office / Workspace -->
+
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/graduate.jpg" alt="BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+
+
+          <!-- Card 2: Team standups -->
+
+
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/price_photo.jpg" alt=" BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+          <!-- Card 3: Friday deploys -->
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/p2m_cover_photo.jpg" alt="BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+          <!-- Card 4: BSc Certificate -->
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/p2m_office.jpg" alt="BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+
+          <!-- Card 5: Tech meetups -->
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/bitmascot.jpg" alt="BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+          <!-- Card 6: Italy / next chapter -->
+          <figure class="gallery-card g-cert">
+            <div class="g-visual" style="background: none; padding: 0; overflow: hidden;">
+              <img src="/p2m_office2.jpg" alt=" BSc in Computer Science"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden;">
+            </div>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Master's -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head center">
+          <span class="kicker">Why a Master's</span>
+          <h2>What I'm looking for next</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <figure class="quote">
+            <blockquote>
+              "After two and a half years in industry, I want to go deeper — into algorithms, distributed systems, and
+              the theoretical foundations behind the tools I use every day."
+            </blockquote>
+            <figcaption>
+              <strong>Academic depth</strong>
+              <span>Strengthen the fundamentals</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              "Italy's universities have a strong research culture and a long tradition in computer science. I want to
+              learn from professors and peers in that environment."
+            </blockquote>
+            <figcaption>
+              <strong>Why Italy</strong>
+              <span>Research, culture, opportunity</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              "My long-term goal is to combine industry experience with a Master's-level education to build software
+              that genuinely matters — and to keep learning for life."
+            </blockquote>
+            <figcaption>
+              <strong>Long-term goal</strong>
+              <span>Build, learn, contribute</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-copy">
+          <span class="kicker">FAQ</span>
+          <h2>Questions <span class="accent">people often ask.</span></h2>
+          <p class="lead">
+            A quick rundown of the things admissions teams, recruiters and clients
+            usually want to know before getting in touch.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>What opportunities are you currently looking for?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Primarily a Master's program in Computer Science or a related field in Italy
+                or elsewhere in the EU.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What's your background and experience?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                I hold a Bachelor's degree in Computer Science and have 2.5+ years of
+                professional experience building production web applications with PHP and
+                Laravel, WordPress etc.
+              </p>
+            </div>
+          </details>
+
+
+          <details class="faq-item">
+            <summary>
+              <span>Are you open to relocating within the EU?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Absolutely. I'm  fully open to relocating
+                anywhere in the EU for the right Master's program or role. 
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Which technologies do you work with?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Day-to-day: PHP, Laravel, MySQL, REST APIs, ReactJs, Tainwind CSS and vanilla
+                JavaScript. I'm also comfortable with Git, Linux.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Can I see your CV </span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Yes — my CV is available on request.Drop me a line and I'll send links over.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What's the best way to reach you?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Email is fastest:
+                <a href="mailto:your.email@example.com">tahamidk27@gmail.com</a>.
+                I usually reply within a short period of time. Linkedin works too if you'd prefer.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo">
+          <span class="logo-mark">TK</span>
+          <span class="logo-text">Tahamid<span>  Khan</span></span>
+        </a>
+        <p class="footer-tag">PHP &amp; Laravel developer · CS graduate · Currently applying for a Master's
+          degree.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/tahamid-khan-216367263/">LinkedIn</a></li>
+          <li><a href="https://github.com/Tahamid-khan-shafaque?tab=repositories">GitHub</a></li>
+          <li><a href="#">Email</a></li>
+        </ul>
+      </div>
+      <div class="footer-cta">
+        <h4>Open to opportunities</h4>
+        <p>Master's offers and research-oriented opportunities that support continuous learning and growth.</p>
+        <a href="#faq" class="btn btn-primary">Read the FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Tahamid Khan. All rights reserved.</span>
+      <span>Handcrafted through continuous learning</span>
+    </div>
+  </footer>
+</body>
+
+</html>
